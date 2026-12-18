@@ -3,7 +3,7 @@
 
 Name:		gr-osmosdr
 Version:	0.2.6
-Release:	5
+Release:	6
 Summary:	Generic gnuradio SDR I/O block
 License:	GPL-3.0-or-later
 Group:		Communications/Radio
